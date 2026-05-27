@@ -3,7 +3,7 @@ export default defineNuxtConfig({
     modules: ['@nuxtjs/tailwindcss'],
     devtools: { enabled: true },
     nitro: {
-        preset: 'bun',
+        preset: 'node-server',
     },
     tailwindcss: {
         config: {
