@@ -1,0 +1,5 @@
+/.DS-store/
+/.output
+/node_modules
+/bun.lock
+/.env
