@@ -6,6 +6,6 @@
   "deploy": {
     "startCommand": "node .output/server/index.mjs",
     "restartPolicyType": "ON_FAILURE",
-    "healthcheckPath": "/"
+    "healthcheckPath": "/api/gold"
   }
 }
