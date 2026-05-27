@@ -1,21 +1,16 @@
 {
   "name": "gold-price-tracker",
-  "private": true,
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "build": "nuxt build",
-    "dev": "nuxt dev",
-    "generate": "nuxt generate",
-    "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "start": "node .output/server/index.mjs"
   },
   "dependencies": {
     "ioredis": "^5.3.2",
-    "nuxt": "^3.11.0",
-    "vue": "^3.4.21",
-    "vue-router": "^4.3.0"
+    "nuxt": "^3.11.0"
   },
-  "devDependencies": {
-    "@nuxtjs/tailwindcss": "^6.11.4"
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
